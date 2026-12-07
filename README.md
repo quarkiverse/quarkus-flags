@@ -53,6 +53,14 @@ void doWork() {
 * **[Cron](https://docs.quarkiverse.io/quarkus-flags/dev/cron.html)** — enable flags on a schedule using CRON expressions.
 * **[OpenFeature](https://docs.quarkiverse.io/quarkus-flags/dev/openfeature.html)** — integrate with the [OpenFeature](https://openfeature.dev) standard.
 
+## Compatibility
+
+| Extension version | Quarkus version | JDK |
+|--------------------|-----------------|-----|
+| 1.0.0 – 1.0.1      | 3.33.x          | 17+ |
+| 1.0.2              | 3.40.x          | 21+ |
+| 2.0.x              | 4.0.x           | 21+ |
+
 ## Documentation
 
 Full documentation is available at https://docs.quarkiverse.io/quarkus-flags/dev/.
