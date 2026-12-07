@@ -155,7 +155,7 @@ public class FlagHibernateOrmProcessor {
                                         + flagSource.getFeature().name() + " = :feature")));
                         // query.setParameter("feature", "foo");
                         bc.invokeInterface(MethodDesc.of(Query.class, "setParameter", Query.class, String.class, Object.class),
-                                query, Const.of(flagSource.getFeature().name()), featureParam);
+                                query, Const.of("feature"), featureParam);
                         // List<MyFlag> resultList = query.getResultList();
                         LocalVar resultList = bc.localVar("resultList",
                                 bc.invokeInterface(MethodDesc.of(Query.class, "getResultList", List.class),
