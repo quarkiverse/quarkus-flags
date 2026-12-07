@@ -4,7 +4,7 @@
     <parent>
         <groupId>io.quarkiverse.flags</groupId>
         <artifactId>quarkus-flags-cache-parent</artifactId>
-        <version>1.0.2</version>
+        <version>999-SNAPSHOT</version>
     </parent>
     <artifactId>quarkus-flags-cache-deployment</artifactId>
     <name>Quarkus Feature Flags - Cache - Deployment</name>
@@ -79,8 +79,4 @@
             </build>
         </profile>
     </profiles>
-
-  <scm>
-    <tag>1.0.2</tag>
-  </scm>
 </project>

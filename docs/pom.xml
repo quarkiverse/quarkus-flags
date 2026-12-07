@@ -4,7 +4,7 @@
     <parent>
         <groupId>io.quarkiverse.flags</groupId>
         <artifactId>quarkus-flags-parent</artifactId>
-        <version>1.0.2</version>
+        <version>999-SNAPSHOT</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
 
@@ -118,8 +118,4 @@
             </plugin>
         </plugins>
     </build>
-
-  <scm>
-    <tag>1.0.2</tag>
-  </scm>
 </project>
